@@ -243,6 +243,9 @@ html[data-theme="dark"] .btn:hover,html[data-theme="dark"] .btn:not(.fill):hover
 .gal figure:hover img{transform:scale(1.04)}
 .gal figcaption{font-size:.8rem;color:var(--ink2);margin-top:6px}
 @media(max-width:760px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.big{line-height:1.08}
+.about img{object-position:top}
+.about.nophoto{grid-template-columns:1fr}
 </style>
 </head>
 <body>
@@ -361,7 +364,7 @@ html[data-theme="dark"] .btn:hover,html[data-theme="dark"] .btn:not(.fill):hover
   <div class="col">
     <p class="big">I trust a robot only after I’ve <em>watched it fail</em>.</p>
     <div class="about">
-      <img src="assets/profile.jpg" alt="Dev Goti" width="260" height="325">
+      <img src="assets/profile.jpg" alt="Dev Goti" width="260" height="325" data-alts="assets/profile.jpg,assets/Profile.jpeg,assets/Profile.jpg,assets/profile.png" onerror="var a=(this.dataset.alts||'').split(',').filter(Boolean);if(a.length){this.dataset.alts=a.slice(1).join(',');this.src=a[0]}else{this.parentNode.classList.add('nophoto');this.remove()}">
       <div>
         <p>That habit runs through everything I build. I would rather find the weak point in simulation, on the bench or in a benchmark than let a clean demo hide it.</p>
         <p>I look for the <strong>honest number</strong>, I fix the <strong>cause</strong> and not the symptom, and I say plainly what still isn’t proven.</p>
